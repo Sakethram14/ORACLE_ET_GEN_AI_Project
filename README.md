@@ -1,6 +1,6 @@
 # ORACLE — Multi-Agent Process Healing System
 
-> Enterprise AI system that detects, reasons about, and heals procurement pipeline anomalies in real time using 5 coordinated AI agents.
+> Enterprise AI system that detects, reasons about, and heals procurement pipeline anomalies in real time using 5 coordinated AI agents .
 
 ![Status](https://img.shields.io/badge/status-hackathon%20demo-blueviolet)
 ![Agents](https://img.shields.io/badge/agents-5-green)
