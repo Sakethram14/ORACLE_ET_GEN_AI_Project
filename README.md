@@ -82,12 +82,15 @@ Open [http://localhost:3000](http://localhost:3000) — the dashboard connects t
 4. **Narrative Audit Trail** — English prose paragraphs, not JSON logs
 5. **Voice-First Oversight** — Web Speech API + waveform visualization
 
-## 📊 Impact Numbers
+## 📊 Demo Scenario Values
 
-- **31 hrs/month** — avg meeting-equivalent lost per employee to manual follow-up
-- **₹3,250/yr** — value reclaimed per employee at median Indian enterprise salary
-- **87% → 14%** — SLA breach probability reduction during demo
-- **8.3 min** — mean time to resolution vs 2–4 hrs manual
+The figures below are **illustrative values built into the demo scenario**, not measurements from a real deployment:
+
+- **87% → 14%**: the SLA-breach probability shown in the demo. The starting value (87%) and the reduction applied by the chosen remediation path are constants in `backend/agents/executor.py` and `backend/agents/scribe.py`.
+- The anomaly itself is injected on purpose by the synthetic telemetry generator, so the detection always has something to find.
+- Remediation actions (`reroute_vendor`, `escalate_manager`, `extend_window`) are mock tools; no external system is contacted.
+
+Business-impact estimates used in the hackathon pitch (hours saved per employee, value reclaimed, time to resolution) were assumptions for the presentation and are not computed anywhere in this codebase.
 
 ## 🔧 Environment Variables
 
